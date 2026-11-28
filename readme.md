@@ -26,7 +26,7 @@ Straight from my [Letterboxd diary](https://letterboxd.com/blaterwolf/films/diar
 <!-- LETTERBOXD:START -->
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/kokuho/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/6/5/6/5/8/1265658-kokuho-0-600-0-900-crop.jpg?v=662ff79da5" width="120" alt="Kokuho, 2025 - ★★★★" /></a><br /><sub>★★★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/this-place-2024/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/5/1/3/6/1055136-this-place-0-600-0-900-crop.jpg?v=72c78d3031" width="120" alt="This Place, 2024 - ★★★" /></a><br /><sub>★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/hula-girls/"><img src="https://a.ltrbxd.com/resized/film-poster/2/6/2/5/2/26252-hula-girls-0-600-0-900-crop.jpg?v=b5cc432510" width="120" alt="Hula Girls, 2006" /></a><br /><sub>watched</sub></td>
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/hula-girls/"><img src="https://a.ltrbxd.com/resized/film-poster/2/6/2/5/2/26252-hula-girls-0-600-0-900-crop.jpg?v=b5cc432510" width="120" alt="Hula Girls, 2006 - ★★★½" /></a><br /><sub>★★★½</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/look-back-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/4/6/1/4/3/9/1461439-look-back-2026-0-600-0-900-crop.jpg?v=6bc3925bb9" width="120" alt="Look Back, 2026 - ★★★½" /></a><br /><sub>★★★½</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/renoir-2025/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/7/7/0/2/8/1277028-renoir-2025-0-600-0-900-crop.jpg?v=b5891a8ba6" width="120" alt="Renoir, 2025 - ★★½" /></a><br /><sub>★★½</sub></td><!-- LETTERBOXD:END -->
 </tr>
