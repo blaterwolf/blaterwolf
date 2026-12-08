@@ -24,11 +24,11 @@ Straight from my [Letterboxd diary](https://letterboxd.com/blaterwolf/films/diar
 <table>
 <tr>
 <!-- LETTERBOXD:START -->
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-invite-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48" width="120" alt="The Invite, 2026 - ★★★★" /></a><br /><sub>★★★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/twinless/1/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/2/8/1/1/6/1128116-twinless-0-600-0-900-crop.jpg?v=685774222b" width="120" alt="Twinless, 2025 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-hunger-games-sunrise-on-the-reaping/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76" width="120" alt="The Hunger Games: Sunrise on the Reaping, 2026 - ★★★½" /></a><br /><sub>★★★½</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/magnifico/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/6/9/5/11695-magnifico-0-600-0-900-crop.jpg?v=75cd4656e0" width="120" alt="Magnifico, 2003" /></a><br /><sub>watched</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/kokuho/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/6/5/6/5/8/1265658-kokuho-0-600-0-900-crop.jpg?v=662ff79da5" width="120" alt="Kokuho, 2025 - ★★★★" /></a><br /><sub>★★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/this-place-2024/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/5/1/3/6/1055136-this-place-0-600-0-900-crop.jpg?v=72c78d3031" width="120" alt="This Place, 2024 - ★★★" /></a><br /><sub>★★★</sub></td><!-- LETTERBOXD:END -->
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/kokuho/"><img src="https://a.ltrbxd.com/resized/film-poster/1/2/6/5/6/5/8/1265658-kokuho-0-600-0-900-crop.jpg?v=662ff79da5" width="120" alt="Kokuho, 2025 - ★★★★" /></a><br /><sub>★★★★</sub></td><!-- LETTERBOXD:END -->
 </tr>
 </table>
 </div>
