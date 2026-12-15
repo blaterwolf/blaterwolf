@@ -24,11 +24,11 @@ Straight from my [Letterboxd diary](https://letterboxd.com/blaterwolf/films/diar
 <table>
 <tr>
 <!-- LETTERBOXD:START -->
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-moment-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/0/1/7/0/4/1301704-the-moment-2026-0-600-0-900-crop.jpg?v=b001663404" width="120" alt="The Moment, 2026 - ★★★" /></a><br /><sub>★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-invite-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/8/5/4/8/3/1/854831-the-invite-2026-0-600-0-900-crop.jpg?v=ee72905e48" width="120" alt="The Invite, 2026 - ★★★★" /></a><br /><sub>★★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/twinless/1/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/2/8/1/1/6/1128116-twinless-0-600-0-900-crop.jpg?v=685774222b" width="120" alt="Twinless, 2025 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-hunger-games-sunrise-on-the-reaping/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-600-0-900-crop.jpg?v=91001efc76" width="120" alt="The Hunger Games: Sunrise on the Reaping, 2026 - ★★★½" /></a><br /><sub>★★★½</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/magnifico/"><img src="https://a.ltrbxd.com/resized/film-poster/1/1/6/9/5/11695-magnifico-0-600-0-900-crop.jpg?v=75cd4656e0" width="120" alt="Magnifico, 2003" /></a><br /><sub>watched</sub></td><!-- LETTERBOXD:END -->
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/club-kid/1/"><img src="https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d" width="120" alt="Club Kid, 2026 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-part-three/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7" width="120" alt="Dune: Part Three, 2026 - ★★★" /></a><br /><sub>★★★</sub></td>
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-part-two/1/"><img src="https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8" width="120" alt="Dune: Part Two, 2024 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-2021/1/"><img src="https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751" width="120" alt="Dune, 2021 - ★★★★" /></a><br /><sub>★★★★</sub></td>
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-moment-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/0/1/7/0/4/1301704-the-moment-2026-0-600-0-900-crop.jpg?v=b001663404" width="120" alt="The Moment, 2026 - ★★★" /></a><br /><sub>★★★</sub></td><!-- LETTERBOXD:END -->
 </tr>
 </table>
 </div>
