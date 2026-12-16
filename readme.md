@@ -24,11 +24,11 @@ Straight from my [Letterboxd diary](https://letterboxd.com/blaterwolf/films/diar
 <table>
 <tr>
 <!-- LETTERBOXD:START -->
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/avengers-doomsday/"><img src="https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411" width="120" alt="Avengers: Doomsday, 2026 - ★★" /></a><br /><sub>★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/club-kid/1/"><img src="https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d" width="120" alt="Club Kid, 2026 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-part-three/"><img src="https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7" width="120" alt="Dune: Part Three, 2026 - ★★★" /></a><br /><sub>★★★</sub></td>
 <td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-part-two/1/"><img src="https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8" width="120" alt="Dune: Part Two, 2024 - ★★★★★" /></a><br /><sub>★★★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-2021/1/"><img src="https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751" width="120" alt="Dune, 2021 - ★★★★" /></a><br /><sub>★★★★</sub></td>
-<td align="center"><a href="https://letterboxd.com/blaterwolf/film/the-moment-2026/"><img src="https://a.ltrbxd.com/resized/film-poster/1/3/0/1/7/0/4/1301704-the-moment-2026-0-600-0-900-crop.jpg?v=b001663404" width="120" alt="The Moment, 2026 - ★★★" /></a><br /><sub>★★★</sub></td><!-- LETTERBOXD:END -->
+<td align="center"><a href="https://letterboxd.com/blaterwolf/film/dune-2021/1/"><img src="https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751" width="120" alt="Dune, 2021 - ★★★★" /></a><br /><sub>★★★★</sub></td><!-- LETTERBOXD:END -->
 </tr>
 </table>
 </div>
